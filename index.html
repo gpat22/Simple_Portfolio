@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <nav>
+      <h1>John Doe</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="developer.jpg" alt="Portrait of Full Stack Developer" class="profile-pic">
+    <h2>Full Stack Developer</h2>
+    <p>Specializing in .NET, MySQL, and REST APIs</p>
+    <button id="hireMeBtn">Hire Me</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate full stack developer with expertise in building scalable applications using .NET, MySQL, and REST APIs.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>.NET Development</li>
+      <li>MySQL Database Design</li>
+      <li>REST API Integration</li>
+      <li>JavaScript & Frontend Development</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <img src="project1.png" alt="Screenshot of Project 1">
+      <h3>Inventory Management System</h3>
+      <p>Built with .NET Core and MySQL, featuring RESTful APIs for seamless integration.</p>
+    </div>
+    <div class="project-card">
+      <img src="project2.png" alt="Screenshot of Project 2">
+      <h3>Customer Portal</h3>
+      <p>Developed using ASP.NET MVC with secure REST APIs and responsive UI.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your Name" required>
+      
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your Email" required>
+      
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Gayatri | Full Stack Developer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
